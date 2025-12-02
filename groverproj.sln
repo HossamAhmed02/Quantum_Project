@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "grover_core", "grover_core\grover_core.pyproj", "{B4A9991F-B27B-4911-AB67-B8D19BB088EE}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "run_test", "run_test\run_test.pyproj", "{F67C4484-3C68-4947-90CC-3DC7AE07868A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4A9991F-B27B-4911-AB67-B8D19BB088EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4A9991F-B27B-4911-AB67-B8D19BB088EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F67C4484-3C68-4947-90CC-3DC7AE07868A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F67C4484-3C68-4947-90CC-3DC7AE07868A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8FB1C52A-FBE0-4BED-89D9-82F0F3D629BE}
+	EndGlobalSection
+EndGlobal
